@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: var(--background, #0a0a0f);
+    --foreground: var(--foreground, #e8e8ec);
+    --card: var(--card, #12121a);
+    --muted: var(--muted, #6b6b80);
+    --border: var(--border, #2a2a3a);
+    --accent: var(--accent, #00d4aa);
+    --error: var(--error, #ff4756);
+  }
+  
+  @media (prefers-color-scheme: light) {
+    :root {
+      --background: #f7f7f5;
+      --foreground: #1c1c1a;
+      --card: #ffffff;
+      --muted: #5d5d58;
+      --border: #d8d8d2;
+      --accent: #00d4aa;
+      --error: #ff4756;
+    }
+  }
+}
